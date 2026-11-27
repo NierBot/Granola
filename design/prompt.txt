@@ -1,0 +1,34 @@
+Technical Requirements
+
+
+Build a mobile-first application using React Native and Expo.
+
+Use TypeScript with reusable components and a clear folder structure.
+
+Use a local database such as SQLite for persistent storage.
+
+All orders, products, formulas, components, ledger entries, stock movements, and settings must persist after the app is closed or restarted.
+
+Use a proper data model with relationships between orders, products, components, and promo bundles.
+
+Implement all financial calculations using numeric values in MAD, avoiding floating-point precision errors where possible.
+
+Keep business logic separate from UI components.
+
+Implement transaction-safe stock deductions and restorations to prevent duplicate inventory changes.
+
+Store order and production records with historical cost snapshots where necessary.
+
+Support offline operation.
+
+Implement localization using a proper translation system for EN, FR, and AR.
+
+Support RTL layout throughout the application when Arabic is selected.
+
+Include form validation, loading states, empty states, error handling, and confirmation dialogs.
+
+Do not use hardcoded sample data as the permanent data source.
+
+Include realistic sample data only for the initial UI preview, with the ability to clear it.
+
+Use a clean, maintainable architecture suitable for future expansion. You can hotlink images from the html

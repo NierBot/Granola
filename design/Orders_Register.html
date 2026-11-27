@@ -1,0 +1,691 @@
+<!DOCTYPE html><html lang="en" dir="ltr"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Orders Register — Warda&#39;s Crunshy Granola</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config" data-stitch-original-src="f0152752aaa4a29e===../../tailwind.config.js">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'success': '#3B6939',
+        'on-success': '#FFFFFF',
+        'warning': '#9A5B00',
+        'on-warning': '#FFFFFF',
+        'light-primary': '#824500',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#FFDCC2',
+        'light-on-primary-container': '#2E1500',
+        'light-secondary': '#4A6637',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#CBEDB1',
+        'light-on-secondary-container': '#092100',
+        'light-tertiary': '#794A00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#FFDDB9',
+        'light-on-tertiary-container': '#2B1700',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#410002',
+        'light-background': '#FEF9EF',
+        'light-on-background': '#1D1C16',
+        'light-surface': '#FEF9EF',
+        'light-surface-dim': '#DEDAD0',
+        'light-surface-bright': '#FEF9EF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F8F3E9',
+        'light-surface-container': '#F2EDE3',
+        'light-surface-container-high': '#ECE8DE',
+        'light-surface-container-highest': '#E7E2D8',
+        'light-on-surface': '#1D1C16',
+        'light-surface-variant': '#F5DECE',
+        'light-on-surface-variant': '#534438',
+        'light-outline': '#867466',
+        'light-outline-variant': '#D8C2B3',
+        'light-inverse-surface': '#32302A',
+        'light-inverse-on-surface': '#F5F0E6',
+        'light-inverse-primary': '#FFB77B',
+        'dark-primary': '#FFB77B',
+        'dark-on-primary': '#4D2700',
+        'dark-primary-container': '#6D3900',
+        'dark-on-primary-container': '#FFDCC2',
+        'dark-secondary': '#B0D097',
+        'dark-on-secondary': '#1D370D',
+        'dark-secondary-container': '#334E22',
+        'dark-on-secondary-container': '#CBEDB1',
+        'dark-tertiary': '#FFB962',
+        'dark-on-tertiary': '#472A00',
+        'dark-tertiary-container': '#663E00',
+        'dark-on-tertiary-container': '#FFDDB9',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#14130E',
+        'dark-on-background': '#E7E2D8',
+        'dark-surface': '#14130E',
+        'dark-surface-dim': '#14130E',
+        'dark-surface-bright': '#3B3932',
+        'dark-surface-container-lowest': '#0F0E09',
+        'dark-surface-container-low': '#1D1C16',
+        'dark-surface-container': '#21201A',
+        'dark-surface-container-high': '#2B2A24',
+        'dark-surface-container-highest': '#36352E',
+        'dark-on-surface': '#E7E2D8',
+        'dark-surface-variant': '#534438',
+        'dark-on-surface-variant': '#D8C2B3',
+        'dark-outline': '#A18D7F',
+        'dark-outline-variant': '#534438',
+        'dark-inverse-surface': '#E7E2D8',
+        'dark-inverse-on-surface': '#32302A',
+        'dark-inverse-primary': '#8F4E03',
+      },
+      borderRadius: {
+        'sm': '6px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '12px',
+        'gutter-lg': '16px',
+        'gutter-xl': '24px',
+        'section': '24px',
+        'page-margin': '16px',
+      },
+      fontFamily: {
+        'display': ['"Alata"', 'sans-serif'],
+        'headline': ['"Alata"', 'sans-serif'],
+        'title': ['"Instrument Sans"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Red Hat Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '400' }],
+        'display-lg-mobile': ['28px', { lineHeight: '36px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'headline-md': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['18px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '600' }],
+        'title-md': ['16px', { lineHeight: '22px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '20px', letterSpacing: '0.15px', fontWeight: '400' }],
+        'body-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.25px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '14px', letterSpacing: '0.3px', fontWeight: '600' }],
+        'mono-md': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '100ms',
+        'surface-enter': '250ms',
+        'surface-exit': '150ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+        'surface-exit': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+        'surface-exit': 'cubic-bezier(0.3, 0, 1, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Mono:wght@400;500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+  <div id="app-root" class="min-h-screen w-full max-w-md mx-auto bg-light-surface flex flex-col relative pb-24">
+
+    <!-- Top App Bar -->
+    <header class="sticky top-0 z-30 bg-light-surface/95 border-b border-light-outline-variant/60 px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-sm">
+      <div class="flex items-center gap-gutter-md min-w-0">
+        <span class="inline-flex items-center justify-center w-10 h-10 rounded-lg bg-light-primary-container text-light-on-primary-container shrink-0 shadow-sm">
+          <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bakery_dining</span>
+        </span>
+        <div class="min-w-0">
+          <h1 data-i18n="appTitle" data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface leading-tight">Warda&#39;s Crunshy</h1>
+          <p data-i18n="tabSubtitle" data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">Orders Register</p>
+        </div>
+      </div>
+
+      <!-- Runtime EN | FR | AR Language Switcher -->
+      <div data-component-id="tabs-horizontal" data-component-type="tabs" data-component-variant="horizontal" class="shrink-0">
+        <div role="tablist" aria-label="App language" class="inline-flex items-center p-gutter-xs rounded-full bg-light-surface-container-high gap-gutter-xs">
+          <button type="button" role="tab" data-lang="en" aria-selected="true" class="lang-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">EN</span>
+          </button>
+          <button type="button" role="tab" data-lang="fr" aria-selected="false" class="lang-btn px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">FR</span>
+          </button>
+          <button type="button" role="tab" data-lang="ar" aria-selected="false" class="lang-btn px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change">
+            <span data-design-text-token="label-sm" class="font-label text-label-sm">AR</span>
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <!-- Main Content -->
+    <main class="flex-1 px-gutter-lg py-gutter-lg flex flex-col gap-gutter-lg">
+
+      <!-- Quick Glance Summary Strip -->
+      <section aria-label="Today&#39;s order pulse" class="grid grid-cols-3 gap-gutter-sm">
+        <div class="p-gutter-md rounded-lg bg-light-surface-container-low flex flex-col gap-gutter-xs">
+          <span data-i18n="pulseActive" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">In Progress</span>
+          <span id="stat-active" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">2</span>
+        </div>
+        <div class="p-gutter-md rounded-lg bg-light-tertiary-container flex flex-col gap-gutter-xs">
+          <span data-i18n="pulseUnpaid" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-tertiary-container">Unpaid</span>
+          <span id="stat-unpaid" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-tertiary-container tabular-nums">2</span>
+        </div>
+        <div class="p-gutter-md rounded-lg bg-light-secondary-container flex flex-col gap-gutter-xs">
+          <span data-i18n="pulseProfit" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-secondary-container">Est. Profit</span>
+          <span id="stat-profit" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-secondary-container tabular-nums">362 MAD</span>
+        </div>
+      </section>
+
+      <!-- Search & Filter Section -->
+      <section aria-label="Search and filter orders" class="flex flex-col gap-gutter-md">
+        <label data-component-id="input-field-icon" data-component-type="input-field" data-component-variant="with-icon" class="relative flex items-center w-full">
+          <span class="sr-only font-label text-label-md" data-design-text-token="label-md">Search orders</span>
+          <span class="material-symbols-outlined text-title-md text-light-on-surface-variant absolute start-3.5 pointer-events-none" aria-hidden="true">search</span>
+          <input id="order-search" type="search" placeholder="Search name, @handle, #W-101, city..." class="w-full ps-10 pe-gutter-md py-gutter-sm rounded-full bg-light-surface-container-lowest border border-light-outline-variant/60 shadow-sm text-light-on-surface font-body text-body-md placeholder:text-light-on-surface-variant focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+        </label>
+
+        <!-- Filter Pills -->
+        <div id="filter-row" class="flex items-center gap-gutter-sm overflow-x-auto pb-gutter-xs">
+          <button type="button" data-filter="all" data-component-id="chip-filter-selected" data-component-type="chip" data-component-variant="filter" aria-pressed="true" class="filter-chip shrink-0 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change">
+            <span data-i18n="filterAll" data-design-text-token="label-md" class="font-label text-label-md">All (3)</span>
+          </button>
+          <button type="button" data-filter="in_progress" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip shrink-0 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md transition-colors duration-state-change">
+            <span data-i18n="filterProgress" data-design-text-token="label-md" class="font-label text-label-md">In Progress</span>
+          </button>
+          <button type="button" data-filter="baking" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip shrink-0 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md transition-colors duration-state-change">
+            <span data-i18n="filterBaking" data-design-text-token="label-md" class="font-label text-label-md">Baking</span>
+          </button>
+          <button type="button" data-filter="unpaid" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip shrink-0 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md transition-colors duration-state-change">
+            <span data-i18n="filterUnpaid" data-design-text-token="label-md" class="font-label text-label-md">Unpaid</span>
+          </button>
+          <button type="button" data-filter="completed" data-component-id="chip-action" data-component-type="chip" data-component-variant="filter" aria-pressed="false" class="filter-chip shrink-0 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md transition-colors duration-state-change">
+            <span data-i18n="filterCompleted" data-design-text-token="label-md" class="font-label text-label-md">Completed</span>
+          </button>
+        </div>
+      </section>
+
+      <!-- Orders Feed -->
+      <section aria-label="Registered orders" id="orders-list" class="flex flex-col gap-gutter-lg"></section>
+
+    </main>
+
+    <!-- Floating Action Button (+ New Order) -->
+    <button id="fab-new-order" type="button" data-component-id="button-fab" data-component-type="button" data-component-variant="primary" class="fixed bottom-24 end-4 z-30 inline-flex items-center gap-gutter-sm px-gutter-lg py-gutter-md rounded-full bg-light-primary text-light-on-primary shadow-md font-label text-label-lg transition-transform duration-state-change active:scale-95">
+      <span class="material-symbols-outlined text-title-lg" aria-hidden="true">add</span>
+      <span data-i18n="newOrder" data-design-text-token="label-lg" class="font-label text-label-lg">New Order</span>
+    </button>
+
+    <!-- Toast Notification -->
+    <div id="toast" role="status" aria-live="polite" class="hidden fixed bottom-36 inset-x-4 max-w-sm mx-auto z-50 px-gutter-lg py-gutter-md rounded-xl bg-light-inverse-surface text-light-inverse-on-surface shadow-lg flex items-center justify-between gap-gutter-sm">
+      <span id="toast-msg" data-design-text-token="body-md" class="font-body text-body-md">Copied to clipboard</span>
+      <span class="material-symbols-outlined text-title-md text-light-inverse-primary" aria-hidden="true">check_circle</span>
+    </div>
+
+    <!-- Order Editor Modal Sheet -->
+    <div id="order-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" class="hidden fixed inset-0 z-50 bg-light-on-surface/40 flex items-end justify-center">
+      <div class="w-full max-w-md bg-light-surface-container-low rounded-t-xl p-gutter-lg max-h-[88vh] overflow-y-auto flex flex-col gap-gutter-md shadow-xl">
+        <div class="flex items-center justify-between gap-gutter-sm pb-gutter-sm border-b border-light-outline-variant/60">
+          <h2 id="modal-title" data-design-text-token="headline-md" class="font-headline text-headline-md text-light-on-surface">New Order</h2>
+          <button id="close-modal" type="button" data-component-id="button-icon" data-component-type="button" data-component-variant="icon" aria-label="Close dialog" class="inline-flex items-center justify-center w-9 h-9 rounded-full bg-light-surface-container text-light-on-surface-variant">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">close</span>
+          </button>
+        </div>
+
+        <form id="order-form" class="flex flex-col gap-gutter-md">
+          <input type="hidden" id="edit-order-id">
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="lblName" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Customer name</span>
+              <input id="f-name" type="text" required placeholder="Salma Benali" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="lblHandle" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Instagram @handle</span>
+              <input id="f-handle" type="text" required placeholder="@salma.eats" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md">
+            </label>
+          </div>
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="lblPhone" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Phone</span>
+              <input id="f-phone" type="tel" placeholder="06 12 34 56 78" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="lblCity" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">City / Address</span>
+              <input id="f-city" type="text" required placeholder="Casablanca, Maarif" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md">
+            </label>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-i18n="lblItems" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Packs &amp; Promos</span>
+            <input id="f-items" type="text" required placeholder="2× Classic Honey 300g, 1× Duo Promo" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md">
+          </label>
+          <div class="grid grid-cols-2 gap-gutter-md">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="lblSubtotal" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Subtotal (MAD)</span>
+              <input id="f-subtotal" type="number" min="0" step="1" value="180" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md tabular-nums">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="lblPackCost" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Pack Cost (MAD)</span>
+              <input id="f-cost" type="number" min="0" step="1" value="88" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md tabular-nums">
+            </label>
+          </div>
+          <div class="grid grid-cols-3 gap-gutter-sm">
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="lblClientFee" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Client Fee</span>
+              <input id="f-client-fee" type="number" min="0" step="1" value="25" class="w-full px-gutter-sm py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md tabular-nums">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="lblCourierCost" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Courier Cost</span>
+              <input id="f-courier" type="number" min="0" step="1" value="25" class="w-full px-gutter-sm py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md tabular-nums">
+            </label>
+            <label class="flex flex-col gap-gutter-xs">
+              <span data-i18n="lblDiscount" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant">Discount</span>
+              <input id="f-discount" type="number" min="0" step="1" value="0" class="w-full px-gutter-sm py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-mono text-mono-md tabular-nums">
+            </label>
+          </div>
+          <label class="flex flex-col gap-gutter-xs">
+            <span data-i18n="lblNotes" data-design-text-token="label-md" class="font-label text-label-md text-light-on-surface-variant">Notes</span>
+            <input id="f-notes" type="text" placeholder="Extra toasted almonds, deliver after 5pm" class="w-full px-gutter-md py-gutter-sm rounded-md bg-light-surface-container-lowest border border-light-outline-variant text-light-on-surface font-body text-body-md">
+          </label>
+          <div class="p-gutter-md rounded-lg bg-light-surface-container flex items-center justify-between gap-gutter-sm">
+            <div>
+              <span data-i18n="lblTotalPays" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">Total Client Pays</span>
+              <span id="preview-total" data-design-text-token="title-lg" class="font-title text-title-lg text-light-on-surface tabular-nums">205 MAD</span>
+            </div>
+            <div class="text-end">
+              <span data-i18n="lblEstProfit" data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">Est. Net Profit</span>
+              <span id="preview-profit" data-design-text-token="title-lg" class="font-title text-title-lg text-light-secondary tabular-nums">+92 MAD</span>
+            </div>
+          </div>
+          <button type="submit" data-component-id="button-primary" data-component-type="button" data-component-variant="primary" class="w-full py-gutter-md rounded-full bg-light-primary text-light-on-primary font-label text-label-lg">
+            <span data-i18n="saveOrder" data-design-text-token="label-lg" class="font-label text-label-lg">Save Order</span>
+          </button>
+        </form>
+      </div>
+    </div>
+
+    <!-- Bottom Navigation Bar (5 Tabs) -->
+    <nav aria-label="Main navigation" class="fixed bottom-0 inset-x-0 max-w-md mx-auto z-30 bg-light-surface-container-low border-t border-light-outline-variant/60">
+      <div data-component-id="tabs-with-icon" data-component-type="tabs" data-component-variant="with-icon" role="tablist" class="grid grid-cols-5 items-center py-gutter-sm px-gutter-xs">
+        <a href="OrdersRegister.html" role="tab" aria-selected="true" class="flex flex-col items-center gap-gutter-xs text-light-primary">
+          <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full bg-light-primary-container text-light-on-primary-container">
+            <span class="material-symbols-outlined text-title-lg" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">receipt_long</span>
+          </span>
+          <span data-i18n="navOrders" data-design-text-token="label-sm" class="font-label text-label-sm">Orders</span>
+        </a>
+        <a href="../profit-ledger/ProfitLedger.html" role="tab" aria-selected="false" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">account_balance_wallet</span>
+          </span>
+          <span data-i18n="navLedger" data-design-text-token="label-sm" class="font-label text-label-sm">Ledger</span>
+        </a>
+        <a href="../components-stock/ComponentsStock.html" role="tab" aria-selected="false" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant relative">
+          <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full relative">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">inventory_2</span>
+            <span class="absolute -top-0.5 end-1 inline-flex items-center justify-center min-w-[16px] h-4 px-1 rounded-full bg-light-error text-light-on-error font-label text-label-sm tabular-nums">2</span>
+          </span>
+          <span data-i18n="navStock" data-design-text-token="label-sm" class="font-label text-label-sm">Stock</span>
+        </a>
+        <a href="../pack-calculator/PackCalculator.html" role="tab" aria-selected="false" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">calculate</span>
+          </span>
+          <span data-i18n="navPacks" data-design-text-token="label-sm" class="font-label text-label-sm">Packs</span>
+        </a>
+        <a href="../promo-packs/PromoPacks.html" role="tab" aria-selected="false" class="flex flex-col items-center gap-gutter-xs text-light-on-surface-variant">
+          <span class="inline-flex items-center justify-center px-gutter-md py-gutter-xs rounded-full">
+            <span class="material-symbols-outlined text-title-lg" aria-hidden="true">redeem</span>
+          </span>
+          <span data-i18n="navPromos" data-design-text-token="label-sm" class="font-label text-label-sm">Promos</span>
+        </a>
+      </div>
+    </nav>
+
+  </div>
+
+  <script>
+    (function () {
+      const i18n = {
+        en: {
+          dir: 'ltr', currency: 'MAD', appTitle: "Warda's Crunshy", tabSubtitle: 'Orders Register',
+          pulseActive: 'In Progress', pulseUnpaid: 'Unpaid', pulseProfit: 'Est. Profit',
+          searchPlaceholder: 'Search name, @handle, #W-101, city...',
+          filterAll: 'All', filterProgress: 'In Progress', filterBaking: 'Baking', filterUnpaid: 'Unpaid', filterCompleted: 'Completed',
+          newOrder: 'New Order', navOrders: 'Orders', navLedger: 'Ledger', navStock: 'Stock', navPacks: 'Packs', navPromos: 'Promos',
+          baking: 'Baking', packed: 'Packed', delivered: 'Delivered', paid: 'Paid',
+          deductStock: 'Deduct Stock', restoreStock: 'Restore Stock', copyDm: 'Copy IG DM',
+          clientPays: 'Client Pays', netProfit: 'Net Profit', saveOrder: 'Save Order',
+          lblName: 'Customer name', lblHandle: 'Instagram @handle', lblPhone: 'Phone', lblCity: 'City / Address',
+          lblItems: 'Packs & Promos', lblSubtotal: 'Subtotal (MAD)', lblPackCost: 'Pack Cost (MAD)',
+          lblClientFee: 'Client Fee', lblCourierCost: 'Courier Cost', lblDiscount: 'Discount', lblNotes: 'Notes',
+          lblTotalPays: 'Total Client Pays', lblEstProfit: 'Est. Net Profit',
+          dmCopied: 'IG DM copied!', stockDeducted: 'Stock deducted for order', stockRestored: 'Stock restored for order',
+          emptyMsg: 'No matching orders found.'
+        },
+        fr: {
+          dir: 'ltr', currency: 'MAD', appTitle: "Warda's Crunshy", tabSubtitle: 'Registre des Commandes',
+          pulseActive: 'En cours', pulseUnpaid: 'Impayées', pulseProfit: 'Bénéfice Est.',
+          searchPlaceholder: 'Nom, @pseudo, #W-101, ville...',
+          filterAll: 'Toutes', filterProgress: 'En cours', filterBaking: 'Cuisson', filterUnpaid: 'Impayées', filterCompleted: 'Terminées',
+          newOrder: 'Nouvelle', navOrders: 'Commandes', navLedger: 'Bilan', navStock: 'Stock', navPacks: 'Packs', navPromos: 'Promos',
+          baking: 'Cuisson', packed: 'Emballée', delivered: 'Livrée', paid: 'Payée',
+          deductStock: 'Déduire Stock', restoreStock: 'Restaurer Stock', copyDm: 'Copier DM IG',
+          clientPays: 'Total Client', netProfit: 'Bénéfice Net', saveOrder: 'Enregistrer',
+          lblName: 'Nom du client', lblHandle: 'Compte @Instagram', lblPhone: 'Téléphone', lblCity: 'Ville / Adresse',
+          lblItems: 'Packs & Promos', lblSubtotal: 'Sous-total (MAD)', lblPackCost: 'Coût Packs (MAD)',
+          lblClientFee: 'Frais Client', lblCourierCost: 'Coût Livreur', lblDiscount: 'Remise', lblNotes: 'Notes',
+          lblTotalPays: 'Total à Payer', lblEstProfit: 'Bénéfice Net Est.',
+          dmCopied: 'Message IG copié !', stockDeducted: 'Stock déduit', stockRestored: 'Stock restauré',
+          emptyMsg: 'Aucune commande trouvée.'
+        },
+        ar: {
+          dir: 'rtl', currency: 'درهم', appTitle: 'غرانولا وردة', tabSubtitle: 'سجل الطلبات',
+          pulseActive: 'قيد التحضير', pulseUnpaid: 'غير مدفوعة', pulseProfit: 'الربح المتوقع',
+          searchPlaceholder: 'ابحث بالاسم، @الحساب، #W-101، المدينة...',
+          filterAll: 'الكل', filterProgress: 'قيد التحضير', filterBaking: 'في الفرن', filterUnpaid: 'غير مدفوعة', filterCompleted: 'مكتملة',
+          newOrder: 'طلب جديد', navOrders: 'الطلبات', navLedger: 'الأرباح', navStock: 'المخزون', navPacks: 'العبوات', navPromos: 'العروض',
+          baking: 'في الفرن', packed: 'مغلفة', delivered: 'تم التوصيل', paid: 'مدفوعة',
+          deductStock: 'خصم المخزون', restoreStock: 'استرجاع المخزون', copyDm: 'نسخ رسالة IG',
+          clientPays: 'مجموع الزبون', netProfit: 'صافي الربح', saveOrder: 'حفظ الطلب',
+          lblName: 'اسم الزبون', lblHandle: 'حساب إنستغرام', lblPhone: 'الهاتف', lblCity: 'المدينة / العنوان',
+          lblItems: 'العبوات والعروض', lblSubtotal: 'المجموع الفرعي', lblPackCost: 'تكلفة العبوات',
+          lblClientFee: 'رسوم التوصيل', lblCourierCost: 'تكلفة الموزع', lblDiscount: 'التخفيض', lblNotes: 'ملاحظات',
+          lblTotalPays: 'مجموع الدفع', lblEstProfit: 'صافي الربح المتوقع',
+          dmCopied: 'تم نسخ رسالة إنستغرام!', stockDeducted: 'تم خصم المخزون', stockRestored: 'تم استرجاع المخزون',
+          emptyMsg: 'لا توجد طلبات مطابقة.'
+        }
+      };
+
+      let currentLang = 'en';
+      try { const saved = localStorage.getItem('warda_lang'); if (saved && i18n[saved]) currentLang = saved; } catch (e) {}
+      let activeFilter = 'all';
+      let searchQuery = '';
+
+      let orders = [
+        {
+          id: '#W-104', timestamp: 'Today, 10:45', name: 'Salma Benali', handle: '@salma.eats',
+          phone: '06 61 42 18 90', city: 'Casablanca, Maarif', notes: 'Extra toasted almonds, deliver after 17:00',
+          items: '2× Classic Honey Almond 300g, 1× Duo Crunch Promo',
+          subtotal: 220, packCost: 98, clientFee: 25, courierCost: 25, discount: 10,
+          statuses: { baking: true, packed: true, delivered: false, paid: false }, stockDeducted: true
+        },
+        {
+          id: '#W-103', timestamp: 'Today, 09:12', name: 'Youssef El Amrani', handle: '@youssef.fit',
+          phone: '06 70 88 12 04', city: 'Rabat, Agdal', notes: 'Include wooden spoon gift',
+          items: '1× Pistachio Rose 300g, 1× Morning Trio Promo',
+          subtotal: 265, packCost: 118, clientFee: 35, courierCost: 35, discount: 0,
+          statuses: { baking: true, packed: false, delivered: false, paid: false }, stockDeducted: false
+        },
+        {
+          id: '#W-102', timestamp: 'Yesterday, 16:30', name: 'Nadia Tazi', handle: '@nadia.kitchen',
+          phone: '06 55 29 73 11', city: 'Marrakech, Gueliz', notes: 'Repeat customer — cash on delivery collected',
+          items: '3× Classic Honey Almond 300g',
+          subtotal: 210, packCost: 90, clientFee: 35, courierCost: 35, discount: 15,
+          statuses: { baking: true, packed: true, delivered: true, paid: true }, stockDeducted: true
+        }
+      ];
+
+      function calcFinancials(o) {
+        const totalClientPays = Math.max(0, o.subtotal + o.clientFee - o.discount);
+        const netProfit = totalClientPays - o.packCost - o.courierCost;
+        return { totalClientPays, netProfit };
+      }
+
+      function showToast(msg) {
+        const toast = document.getElementById('toast');
+        document.getElementById('toast-msg').textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(window._toastTimer);
+        window._toastTimer = setTimeout(() => toast.classList.add('hidden'), 2400);
+      }
+
+      function buildDmText(o) {
+        const t = i18n[currentLang];
+        const { totalClientPays } = calcFinancials(o);
+        const activeStages = Object.entries(o.statuses).filter(([, v]) => v).map(([k]) => t[k]).join(' • ') || t.baking;
+        if (currentLang === 'fr') return `Bonjour ${o.name} ! Commande ${o.id} (${o.items}) — Statut : ${activeStages}. Total à payer : ${totalClientPays} ${t.currency}. Merci pour votre confiance !`;
+        if (currentLang === 'ar') return `مرحباً ${o.name}! طلبك رقم ${o.id} (${o.items}) — الحالة: ${activeStages}. المجموع: ${totalClientPays} ${t.currency}. شكراً لثقتكم في غرانولا وردة!`;
+        return `Hi ${o.name}! Your Warda's Crunshy order ${o.id} (${o.items}) is currently: ${activeStages}. Total: ${totalClientPays} ${t.currency}. Thank you!`;
+      }
+
+      function applyLanguage(lang) {
+        currentLang = lang;
+        try { localStorage.setItem('warda_lang', lang); } catch (e) {}
+        const t = i18n[lang];
+        document.documentElement.lang = lang;
+        document.documentElement.dir = t.dir;
+
+        document.querySelectorAll('.lang-btn').forEach((btn) => {
+          const isSel = btn.dataset.lang === lang;
+          btn.setAttribute('aria-selected', String(isSel));
+          btn.className = isSel
+            ? 'lang-btn px-gutter-sm py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-sm transition-colors duration-state-change'
+            : 'lang-btn px-gutter-sm py-gutter-xs rounded-full text-light-on-surface-variant font-label text-label-sm transition-colors duration-state-change';
+        });
+
+        document.querySelectorAll('[data-i18n]').forEach((el) => {
+          const key = el.dataset.i18n;
+          if (t[key]) el.textContent = key === 'filterAll' ? `${t[key]} (${orders.length})` : t[key];
+        });
+
+        document.getElementById('order-search').placeholder = t.searchPlaceholder;
+        renderOrders();
+      }
+
+      function matchesFilter(o) {
+        const s = o.statuses;
+        if (activeFilter === 'in_progress') return !(s.delivered && s.paid);
+        if (activeFilter === 'baking') return s.baking && !s.packed;
+        if (activeFilter === 'unpaid') return !s.paid;
+        if (activeFilter === 'completed') return s.delivered && s.paid;
+        return true;
+      }
+
+      function matchesSearch(o) {
+        if (!searchQuery) return true;
+        const q = searchQuery.toLowerCase();
+        return o.name.toLowerCase().includes(q) || o.handle.toLowerCase().includes(q) || o.id.toLowerCase().includes(q) || o.city.toLowerCase().includes(q);
+      }
+
+      function renderOrders() {
+        const t = i18n[currentLang];
+        const activeCount = orders.filter((o) => !(o.statuses.delivered && o.statuses.paid)).length;
+        const unpaidCount = orders.filter((o) => !o.statuses.paid).length;
+        const totalProfit = orders.reduce((acc, o) => acc + calcFinancials(o).netProfit, 0);
+        document.getElementById('stat-active').textContent = activeCount;
+        document.getElementById('stat-unpaid').textContent = unpaidCount;
+        document.getElementById('stat-profit').textContent = `${totalProfit} ${t.currency}`;
+
+        const container = document.getElementById('orders-list');
+        const filtered = orders.filter((o) => matchesFilter(o) && matchesSearch(o));
+        if (filtered.length === 0) {
+          container.innerHTML = `<div class="p-gutter-xl rounded-xl bg-light-surface-container-low text-center"><span class="material-symbols-outlined text-headline-lg text-light-on-surface-variant mb-gutter-sm" aria-hidden="true">search_off</span><p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface-variant">${t.emptyMsg}</p></div>`;
+          return;
+        }
+
+        const stageIcons = { baking: 'oven_gen', packed: 'package_2', delivered: 'local_shipping', paid: 'payments' };
+
+        container.innerHTML = filtered.map((o) => {
+          const { totalClientPays, netProfit } = calcFinancials(o);
+          const profitColor = netProfit >= 0 ? 'text-light-secondary' : 'text-light-error';
+
+          const chipsHtml = ['baking', 'packed', 'delivered', 'paid'].map((stage) => {
+            const active = o.statuses[stage];
+            const compId = active ? 'chip-with-icon' : 'chip-status-pending';
+            const cls = active
+              ? 'bg-light-secondary-container text-light-on-secondary-container'
+              : 'bg-light-surface-container text-light-on-surface-variant';
+            const fillStyle = active ? 'style="font-variation-settings: \'FILL\' 1;"' : '';
+            return `
+              <button type="button" data-action="toggle-status" data-id="${o.id}" data-stage="${stage}" data-component-id="${compId}" data-component-type="chip" data-component-variant="with-icon" aria-pressed="${active}" class="inline-flex items-center gap-gutter-xs px-gutter-sm py-gutter-xs rounded-full font-label text-label-sm transition-colors duration-state-change ${cls}">
+                <span class="material-symbols-outlined text-body-md" ${fillStyle} aria-hidden="true">${stageIcons[stage]}</span>
+                <span data-design-text-token="label-sm" class="font-label text-label-sm">${t[stage]}</span>
+              </button>
+            `;
+          }).join('');
+
+          const stockCompId = o.stockDeducted ? 'button-restore-with-icon' : 'button-secondary-with-icon';
+          const stockBtnCls = o.stockDeducted ? 'bg-light-tertiary-container text-light-on-tertiary-container' : 'bg-light-secondary-container text-light-on-secondary-container';
+          const stockBtnText = o.stockDeducted ? t.restoreStock : t.deductStock;
+          const stockBtnIcon = o.stockDeducted ? 'undo' : 'inventory_2';
+
+          return `
+            <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="p-gutter-lg rounded-xl bg-light-surface-container-lowest shadow-sm flex flex-col gap-gutter-md">
+              <header class="flex items-start justify-between gap-gutter-sm">
+                <div class="min-w-0">
+                  <div class="flex items-center gap-gutter-sm">
+                    <span data-design-text-token="mono-md" class="font-mono text-mono-md text-light-primary tabular-nums">${o.id}</span>
+                    <span data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant tabular-nums">${o.timestamp}</span>
+                  </div>
+                  <h3 data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface">${o.name}</h3>
+                  <p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${o.handle} • ${o.city}</p>
+                </div>
+                <div class="flex items-center gap-gutter-xs shrink-0">
+                  <button type="button" data-action="edit" data-id="${o.id}" aria-label="Edit ${o.id}" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container text-light-on-surface-variant hover:bg-light-surface-container-high">
+                    <span class="material-symbols-outlined text-body-lg" aria-hidden="true">edit</span>
+                  </button>
+                  <button type="button" data-action="delete" data-id="${o.id}" aria-label="Delete ${o.id}" class="inline-flex items-center justify-center w-8 h-8 rounded-full bg-light-surface-container text-light-error hover:bg-light-error-container">
+                    <span class="material-symbols-outlined text-body-lg" aria-hidden="true">delete</span>
+                  </button>
+                </div>
+              </header>
+
+              <div class="p-gutter-md rounded-lg bg-light-surface-container-low flex flex-col gap-gutter-xs">
+                <p data-design-text-token="body-md" class="font-body text-body-md text-light-on-surface">${o.items}</p>
+                ${o.notes ? `<p data-design-text-token="body-sm" class="font-body text-body-sm text-light-on-surface-variant">${o.notes}</p>` : ''}
+              </div>
+
+              <div class="flex flex-wrap items-center gap-gutter-xs">${chipsHtml}</div>
+
+              <div class="grid grid-cols-2 gap-gutter-sm pt-gutter-sm border-t border-light-outline-variant/60">
+                <div>
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">${t.clientPays}</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md text-light-on-surface tabular-nums">${totalClientPays} ${t.currency}</span>
+                </div>
+                <div class="text-end">
+                  <span data-design-text-token="label-sm" class="font-label text-label-sm text-light-on-surface-variant block">${t.netProfit}</span>
+                  <span data-design-text-token="title-md" class="font-title text-title-md ${profitColor} tabular-nums">+${netProfit} ${t.currency}</span>
+                </div>
+              </div>
+
+              <footer class="grid grid-cols-2 gap-gutter-sm">
+                <button type="button" data-action="toggle-stock" data-id="${o.id}" data-component-id="${stockCompId}" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded-full font-label text-label-md transition-colors duration-state-change ${stockBtnCls}">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">${stockBtnIcon}</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">${stockBtnText}</span>
+                </button>
+                <button type="button" data-action="copy-dm" data-id="${o.id}" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-xs px-gutter-sm py-gutter-sm rounded-full bg-light-primary-container text-light-on-primary-container font-label text-label-md transition-colors duration-state-change">
+                  <span class="material-symbols-outlined text-body-lg" aria-hidden="true">content_copy</span>
+                  <span data-design-text-token="label-md" class="font-label text-label-md">${t.copyDm}</span>
+                </button>
+              </footer>
+            </article>
+          `;
+        }).join('');
+      }
+
+      document.querySelectorAll('.lang-btn').forEach((btn) => btn.addEventListener('click', () => applyLanguage(btn.dataset.lang)));
+      document.getElementById('order-search').addEventListener('input', (e) => { searchQuery = e.target.value.trim(); renderOrders(); });
+      document.querySelectorAll('.filter-chip').forEach((chip) => {
+        chip.addEventListener('click', () => {
+          activeFilter = chip.dataset.filter;
+          document.querySelectorAll('.filter-chip').forEach((c) => {
+            const isSel = c.dataset.filter === activeFilter;
+            c.setAttribute('aria-pressed', String(isSel));
+            c.className = isSel
+              ? 'filter-chip shrink-0 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-primary text-light-on-primary font-label text-label-md transition-colors duration-state-change'
+              : 'filter-chip shrink-0 inline-flex items-center px-gutter-md py-gutter-xs rounded-full bg-light-surface-container-low text-light-on-surface-variant font-label text-label-md transition-colors duration-state-change';
+          });
+          renderOrders();
+        });
+      });
+
+      document.getElementById('orders-list').addEventListener('click', (e) => {
+        const btn = e.target.closest('button[data-action]');
+        if (!btn) return;
+        const { action, id, stage } = btn.dataset;
+        const order = orders.find((o) => o.id === id);
+        if (!order) return;
+        const t = i18n[currentLang];
+        if (action === 'toggle-status') { order.statuses[stage] = !order.statuses[stage]; renderOrders(); }
+        else if (action === 'toggle-stock') { order.stockDeducted = !order.stockDeducted; renderOrders(); showToast(`${order.stockDeducted ? t.stockDeducted : t.stockRestored} (${order.id})`); }
+        else if (action === 'copy-dm') { const text = buildDmText(order); if (navigator.clipboard && navigator.clipboard.writeText) navigator.clipboard.writeText(text).catch(() => {}); showToast(t.dmCopied); }
+        else if (action === 'delete') { orders = orders.filter((o) => o.id !== id); applyLanguage(currentLang); }
+        else if (action === 'edit') { openModal(order); }
+      });
+
+      const modal = document.getElementById('order-modal');
+      function updatePreview() {
+        const t = i18n[currentLang];
+        const sub = Number(document.getElementById('f-subtotal').value) || 0;
+        const cost = Number(document.getElementById('f-cost').value) || 0;
+        const fee = Number(document.getElementById('f-client-fee').value) || 0;
+        const courier = Number(document.getElementById('f-courier').value) || 0;
+        const disc = Number(document.getElementById('f-discount').value) || 0;
+        const total = Math.max(0, sub + fee - disc);
+        const profit = total - cost - courier;
+        document.getElementById('preview-total').textContent = `${total} ${t.currency}`;
+        document.getElementById('preview-profit').textContent = `${profit >= 0 ? '+' : ''}${profit} ${t.currency}`;
+      }
+      function openModal(order) {
+        const t = i18n[currentLang];
+        document.getElementById('edit-order-id').value = order ? order.id : '';
+        document.getElementById('modal-title').textContent = order ? order.id : t.newOrder;
+        document.getElementById('f-name').value = order ? order.name : '';
+        document.getElementById('f-handle').value = order ? order.handle : '';
+        document.getElementById('f-phone').value = order ? order.phone : '';
+        document.getElementById('f-city').value = order ? order.city : '';
+        document.getElementById('f-items').value = order ? order.items : '';
+        document.getElementById('f-subtotal').value = order ? order.subtotal : 180;
+        document.getElementById('f-cost').value = order ? order.packCost : 88;
+        document.getElementById('f-client-fee').value = order ? order.clientFee : 25;
+        document.getElementById('f-courier').value = order ? order.courierCost : 25;
+        document.getElementById('f-discount').value = order ? order.discount : 0;
+        document.getElementById('f-notes').value = order ? order.notes : '';
+        updatePreview();
+        modal.classList.remove('hidden');
+      }
+      document.getElementById('fab-new-order').addEventListener('click', () => openModal(null));
+      document.getElementById('close-modal').addEventListener('click', () => modal.classList.add('hidden'));
+      ['f-subtotal', 'f-cost', 'f-client-fee', 'f-courier', 'f-discount'].forEach((id) => document.getElementById(id).addEventListener('input', updatePreview));
+      document.getElementById('order-form').addEventListener('submit', (e) => {
+        e.preventDefault();
+        const editId = document.getElementById('edit-order-id').value;
+        const payload = {
+          name: document.getElementById('f-name').value.trim(), handle: document.getElementById('f-handle').value.trim(),
+          phone: document.getElementById('f-phone').value.trim(), city: document.getElementById('f-city').value.trim(),
+          items: document.getElementById('f-items').value.trim(), subtotal: Number(document.getElementById('f-subtotal').value) || 0,
+          packCost: Number(document.getElementById('f-cost').value) || 0, clientFee: Number(document.getElementById('f-client-fee').value) || 0,
+          courierCost: Number(document.getElementById('f-courier').value) || 0, discount: Number(document.getElementById('f-discount').value) || 0,
+          notes: document.getElementById('f-notes').value.trim()
+        };
+        if (editId) { const existing = orders.find((o) => o.id === editId); if (existing) Object.assign(existing, payload); }
+        else { orders.unshift({ id: `#W-${101 + orders.length}`, timestamp: 'Just now', ...payload, statuses: { baking: true, packed: false, delivered: false, paid: false }, stockDeducted: false }); }
+        modal.classList.add('hidden');
+        applyLanguage(currentLang);
+      });
+
+      applyLanguage(currentLang);
+    })();
+  </script>
+
+
+</body></html>

@@ -1,0 +1,6 @@
+{
+  "name": "Warda's Crunshy",
+  "description": "Offline artisanal granola business manager for orders, profit ledger, stock inventory, pack formulas, and promo bundles with EN/FR/AR localization and RTL support.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
